@@ -1,1 +1,1 @@
-Geometric Program in wireless
+Geometric Program(GP) optimization problem in wireless
